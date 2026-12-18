@@ -1,0 +1,12 @@
+# Environment files
+.env
+
+# Log files
+logs/*.log
+
+# Temporary files
+*.tmp
+*~
+
+# Backup archives
+*.tar.gz
